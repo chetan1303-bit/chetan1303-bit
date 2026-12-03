@@ -52,8 +52,8 @@ An e-commerce project involving product categories and Firebase Firestore integr
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/YOUR-USERNAME
-- LinkedIn: YOUR-LINKEDIN-URL
+- GitHub: https://github.com/chetan1303-bit
+- LinkedIn: kedin.com/in/chetan-sharma-77a8a6341/
 
 ---
 
